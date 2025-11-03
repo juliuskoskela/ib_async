@@ -12,6 +12,11 @@ build
 html
 doctrees
 ib_async.egg-info
-poetry.lock
 *.csv
 *.json
+
+# Nix
+result
+result-*
+.direnv
+.devshell-installed
